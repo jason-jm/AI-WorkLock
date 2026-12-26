@@ -2,7 +2,7 @@
 
 [English](../README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · **Français** · [Español](README.es.md)
 
-## Verrouiller l’écran pendant que l’IA continue de travailler ?
+## Verrouillez votre écran pendant que l’IA continue de travailler.
 
 Votre IA écrit du code et lance des tests. Vous aimeriez quitter votre bureau quelques minutes. Keep Awake empêche la mise en veille du Mac et de ses écrans et les recouvre d’un écran protégé par mot de passe. Un enfant qui touche au clavier ou une personne de passage risque ainsi moins d’interrompre votre travail.
 

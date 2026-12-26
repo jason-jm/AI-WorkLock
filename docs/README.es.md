@@ -2,7 +2,7 @@
 
 [English](../README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Español**
 
-## ¿Quieres bloquear la pantalla mientras la IA sigue trabajando?
+## Bloquea la pantalla mientras la IA sigue trabajando.
 
 Deja que la IA escriba código y ejecute pruebas mientras te tomas un descanso. Keep Awake mantiene activos el Mac y sus pantallas y las cubre con una pantalla protegida por contraseña. Así reduces el riesgo de que un niño toque el teclado o alguien use tu ordenador e interrumpa la tarea.
 

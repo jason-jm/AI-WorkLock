@@ -2,9 +2,9 @@
 
 **English** · [简体中文](docs/README.zh-Hans.md) · [繁體中文](docs/README.zh-Hant.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Deutsch](docs/README.de.md) · [Français](docs/README.fr.md) · [Español](docs/README.es.md)
 
-## Want to lock your screen while AI keeps working?
+## Lock your screen while AI keeps working.
 
-You start a long coding task, then step away to make dinner. Keep Awake keeps your Mac and display awake and puts a password screen over every display. A child tapping the keyboard or someone walking up to your desk is less likely to interrupt the work.
+Step away while your AI assistant writes code or runs tests. Keep Awake prevents your Mac from sleeping and covers every display with a password screen, so kids tapping the keyboard or someone at your desk are less likely to interrupt the job.
 
 **[↓ Download for Mac](https://github.com/jason-jm/keep-awake/releases/latest/download/Keep-Awake-universal.dmg)** · [SHA-256](https://github.com/jason-jm/keep-awake/releases/latest/download/Keep-Awake-universal.dmg.sha256) · [All releases](https://github.com/jason-jm/keep-awake/releases)
 

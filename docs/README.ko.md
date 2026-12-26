@@ -2,7 +2,7 @@
 
 [English](../README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · **한국어** · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
-## 화면은 잠그고 AI 작업은 계속하고 싶으신가요?
+## 화면을 잠가도 AI는 계속 일합니다.
 
 AI에 코드 작성과 테스트를 맡겨 두고 잠시 자리를 비워 보세요. Keep Awake는 Mac과 디스플레이의 잠자기를 막고 별도 암호로 모든 화면을 가립니다. 아이가 키보드를 누르거나 다른 사람이 컴퓨터를 만져도 작업이 중단될 위험을 줄여 줍니다.
 

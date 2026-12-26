@@ -2,7 +2,7 @@
 
 [English](../README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md)
 
-## Den Bildschirm sperren, während die KI weiterarbeitet?
+## Sperre deinen Bildschirm, während die KI weiterarbeitet.
 
 Deine KI schreibt Code und führt Tests aus. Du möchtest kurz in die Küche. Keep Awake hält deinen Mac und seine Displays wach und verdeckt alle Bildschirme mit einem Passwortschutz. So können Kinder oder andere Personen am Schreibtisch deine Arbeit nicht so leicht versehentlich unterbrechen.
 

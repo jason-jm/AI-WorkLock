@@ -2,7 +2,7 @@
 
 [English](../README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · **日本語** · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
-## 画面をロックしても、AI の作業は続けたい。
+## 画面をロックしても、AI は作業を続けます。
 
 AI にコードの作成やテストを任せて、ちょっと席を外したいときに。Keep Awake は Mac とディスプレイのスリープを防ぎ、すべての画面を専用パスワードで覆います。お子さんがキーボードに触れたり、ほかの人がパソコンを操作したりしても、作業を中断されにくくなります。
 

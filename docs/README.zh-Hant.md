@@ -2,7 +2,7 @@
 
 [English](../README.md) · [简体中文](README.zh-Hans.md) · **繁體中文** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
-## 想鎖住螢幕，又希望 AI 繼續工作？
+## 鎖定螢幕，讓 AI 繼續工作。
 
 讓 AI 寫程式、跑測試，自己先去吃飯。Keep Awake 能讓 Mac 保持喚醒、螢幕常亮，並用獨立密碼遮住所有顯示器。孩子好奇敲鍵盤，或有人走到你的電腦前，都不容易打斷手上的工作。
 
