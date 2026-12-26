@@ -1,0 +1,26 @@
+name: macOS
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Check strings and run tests
+        run: |
+          plutil -lint Resources/Info.plist Resources/*.lproj/Localizable.strings
+          ./Scripts/test.sh
+      - name: Build a local app and check its bundle
+        run: |
+          ./build.sh
+          codesign --verify --strict --verbose=2 "build/Keep Awake.app"
+          for catalog in Resources/*.lproj/Localizable.strings; do
+            cmp "$catalog" "build/Keep Awake.app/Contents/$catalog"
+          done

@@ -1,0 +1,17 @@
+.DS_Store
+.build/
+.swiftpm/
+build/
+release/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.app/
+*.dmg
+*.p12
+*.p8
+*.key
+*.pem
+.env
+.env.*
+__pycache__/
