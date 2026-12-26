@@ -148,7 +148,7 @@ struct MenuView: View {
                 .foregroundStyle(controller.isRunning ? Color.orange : Color.secondary)
                 .frame(width: 28)
             VStack(alignment: .leading, spacing: 2) {
-                Text("Keep Awake").font(.headline)
+                Text("AI-Awake Lockscreen").font(.headline)
                 ForEach(controller.statusLines, id: \.self) { line in
                     Text(line)
                         .fixedSize(horizontal: false, vertical: true)
@@ -258,7 +258,7 @@ struct MenuView: View {
         HStack {
             if !controller.simulatesInput {
                 if let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String {
-                    Text("Keep Awake \(version)").font(.caption).foregroundStyle(.secondary)
+                    Text("AI-Awake Lockscreen \(version)").font(.caption).foregroundStyle(.secondary)
                 }
             } else if controller.hasPermission {
                 Button(tr("input.now")) { controller.performNow() }

@@ -20,7 +20,7 @@ jobs:
       - name: Build a local app and check its bundle
         run: |
           ./build.sh
-          codesign --verify --strict --verbose=2 "build/Keep Awake.app"
+          codesign --verify --strict --verbose=2 "build/AI-Awake Lockscreen.app"
           for catalog in Resources/*.lproj/Localizable.strings; do
-            cmp "$catalog" "build/Keep Awake.app/Contents/$catalog"
+            cmp "$catalog" "build/AI-Awake Lockscreen.app/Contents/$catalog"
           done

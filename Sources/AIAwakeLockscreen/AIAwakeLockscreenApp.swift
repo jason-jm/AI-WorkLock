@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct KeepAwakeApp: App {
+struct AIAwakeLockscreenApp: App {
     @StateObject private var controller: AwakeController
     @StateObject private var sleep: SleepScheduler
     @StateObject private var screenLock: ScreenLockController

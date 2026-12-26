@@ -3,7 +3,8 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-APP_NAME="Keep Awake"
+APP_NAME="$(plutil -extract CFBundleName raw Resources/Info.plist)"
+EXECUTABLE="$(plutil -extract CFBundleExecutable raw Resources/Info.plist)"
 BUILD_DIR="build"
 APP="$BUILD_DIR/$APP_NAME.app"
 MODE="${1:-local}"
@@ -34,7 +35,7 @@ BIN_DIR="$(swift build "${args[@]}" --show-bin-path)"
 
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
-cp "$BIN_DIR/KeepAwake" "$APP/Contents/MacOS/KeepAwake"
+cp "$BIN_DIR/AIAwakeLockscreen" "$APP/Contents/MacOS/$EXECUTABLE"
 cp Resources/Info.plist "$APP/Contents/Info.plist"
 for locale in Resources/*.lproj; do
     plutil -lint -s "$locale/Localizable.strings"
@@ -42,7 +43,7 @@ for locale in Resources/*.lproj; do
     cp "$locale/Localizable.strings" "$APP/Contents/Resources/$(basename "$locale")/"
 done
 # Keep local source and SDK paths out of the distributed binary.
-strip -S "$APP/Contents/MacOS/KeepAwake"
+strip -S "$APP/Contents/MacOS/$EXECUTABLE"
 
 if [[ ! -f "$BUILD_DIR/AppIcon.icns" || Scripts/make_icon.swift -nt "$BUILD_DIR/AppIcon.icns" ]]; then
     rm -rf "$BUILD_DIR/AppIcon.iconset"
@@ -52,7 +53,7 @@ fi
 cp "$BUILD_DIR/AppIcon.icns" "$APP/Contents/Resources/AppIcon.icns"
 
 if [[ "$MODE" == release ]]; then
-    for arch in arm64 x86_64; do lipo "$APP/Contents/MacOS/KeepAwake" -verify_arch "$arch"; done
+    for arch in arm64 x86_64; do lipo "$APP/Contents/MacOS/$EXECUTABLE" -verify_arch "$arch"; done
     codesign --force --sign "$IDENTITY" --options runtime --timestamp "$APP"
     codesign --verify --strict --all-architectures "$APP"
     exec Scripts/release.sh "$IDENTITY"
@@ -63,8 +64,12 @@ echo "Built $APP"
 
 if [[ "$MODE" == install ]]; then
     destination="/Applications/$APP_NAME.app"
-    if pgrep -x KeepAwake >/dev/null; then
-        echo "Unlock and quit Keep Awake before installing a development build." >&2
+    if pgrep -x KeepAwake >/dev/null || pgrep -f "/Contents/MacOS/$EXECUTABLE( |$)" >/dev/null; then
+        echo "Unlock and quit AI-Awake Lockscreen before installing a development build." >&2
+        exit 1
+    fi
+    if [[ -e "/Applications/Keep Awake.app" ]]; then
+        echo "Keep Awake is installed. Quit it and move the old copy out of Applications before upgrading." >&2
         exit 1
     fi
     if [[ -e "$destination" || -L "$destination" ]]; then

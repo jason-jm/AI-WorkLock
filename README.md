@@ -1,20 +1,22 @@
-# Keep Awake
+# AI-Awake Lockscreen
 
 **English** · [简体中文](docs/README.zh-Hans.md) · [繁體中文](docs/README.zh-Hant.md) · [日本語](docs/README.ja.md) · [한국어](docs/README.ko.md) · [Deutsch](docs/README.de.md) · [Français](docs/README.fr.md) · [Español](docs/README.es.md)
 
 ## Lock your screen while AI keeps working.
 
-Step away while your AI assistant writes code or runs tests. Keep Awake prevents your Mac from sleeping and covers every display with a password screen, so kids tapping the keyboard or someone at your desk are less likely to interrupt the job.
+Step away while your AI assistant writes code or runs tests. AI-Awake Lockscreen prevents your Mac from sleeping and covers every display with a password screen, so kids tapping the keyboard or someone at your desk are less likely to interrupt the job.
 
-**[↓ Download for Mac](https://github.com/jason-jm/keep-awake/releases/latest/download/Keep-Awake-universal.dmg)** · [SHA-256](https://github.com/jason-jm/keep-awake/releases/latest/download/Keep-Awake-universal.dmg.sha256) · [All releases](https://github.com/jason-jm/keep-awake/releases)
+**[↓ Download for Mac](https://github.com/jason-jm/AI-Awake-Lockscreen/releases/latest/download/AI-Awake-Lockscreen-universal.dmg)** · [SHA-256](https://github.com/jason-jm/AI-Awake-Lockscreen/releases/latest/download/AI-Awake-Lockscreen-universal.dmg.sha256) · [All releases](https://github.com/jason-jm/AI-Awake-Lockscreen/releases)
 
 Free and open source · MIT · macOS 13+ · Apple silicon + Intel
 
-![The Keep Awake menu next to the password screen](docs/images/en.jpg)
+![The AI-Awake Lockscreen menu next to the password screen](docs/images/en.jpg)
 
 ## Get started
 
-1. Open the DMG, drag **Keep Awake** into **Applications**, and launch it. macOS 13 or later, on Apple silicon or Intel.
+**Upgrading from Keep Awake?** Unlock and quit the old app, then move it out of Applications before installing AI-Awake Lockscreen. Your settings and App Lock password carry over.
+
+1. Open the DMG, drag **AI-Awake Lockscreen** into **Applications**, and launch it. macOS 13 or later, on Apple silicon or Intel.
 2. Click the cup in the menu bar. The switch keeps your Mac and display awake. Click the globe to change languages or follow macOS.
 3. Start your job and choose **Lock now**. On first use, set a separate App Lock password of at least six characters. Never enter your Mac login password here. Check that every display is covered before leaving.
 4. Enter the App Lock password to return. Your previous wake settings resume.

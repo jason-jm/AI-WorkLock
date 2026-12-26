@@ -14,7 +14,7 @@
 "auto.help" = "La pausa restablece el reposo normal. El horario programado sigue activo.";
 "startup" = "Mantener activo al abrir la app";
 "login" = "Abrir al iniciar sesión";
-"login.allow" = "Permite Keep Awake en Ajustes del Sistema › General › Ítems de inicio.";
+"login.allow" = "Permite AI-Awake Lockscreen en Ajustes del Sistema › General › Ítems de inicio.";
 "quit" = "Salir";
 "back" = "Volver";
 "dismiss" = "Cerrar";
@@ -41,7 +41,7 @@
 "lock.key" = "{0} cada {1}";
 "lock.hint" = "Cubre las pantallas mientras las tareas siguen en marcha. Forzar la salida quita la protección.";
 "lock.hold" = "El bloqueo suspende la pausa automática y omite los reposos programados.";
-"lock.active" = "Keep Awake está bloqueado";
+"lock.active" = "AI-Awake Lockscreen está bloqueado";
 "lock.prompt" = "Contraseña de la app";
 "lock.unlock" = "Desbloquear";
 "lock.retry" = "Inténtalo de nuevo en {0}";
@@ -49,7 +49,7 @@
 "lock.failed" = "No se pudieron cubrir todas las pantallas. El bloqueo está desactivado.";
 "pass.newTitle" = "Crear contraseña de bloqueo";
 "pass.changeTitle" = "Cambiar contraseña de bloqueo";
-"pass.hint" = "Elige una contraseña exclusiva para Keep Awake. No uses la de inicio de sesión del Mac.";
+"pass.hint" = "Elige una contraseña exclusiva para AI-Awake Lockscreen. No uses la de inicio de sesión del Mac.";
 "pass.current" = "Contraseña actual";
 "pass.new" = "Nueva contraseña (mínimo 6 caracteres)";
 "pass.repeat" = "Repite la nueva contraseña";
@@ -76,7 +76,7 @@
 "sleep.remaining" = "Quedan {0}";
 "sleep.minutes" = "minutos";
 "sleep.next" = "Próximo reposo · {0}";
-"sleep.paused" = "Keep Awake está en pausa. El Mac podría entrar en reposo antes.";
+"sleep.paused" = "AI-Awake Lockscreen está en pausa. El Mac podría entrar en reposo antes.";
 "sleep.early" = "La pausa automática se activará antes. El Mac podría entrar en reposo antes.";
 "sleep.invalidMinutes" = "Introduce un número entero del 1 al 10 080.";
 "sleep.future" = "Elige una hora posterior.";

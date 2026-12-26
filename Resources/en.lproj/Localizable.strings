@@ -14,7 +14,7 @@
 "auto.help" = "Pausing restores normal sleep settings. Scheduled sleep still runs.";
 "startup" = "Start keeping awake on launch";
 "login" = "Open at login";
-"login.allow" = "Allow Keep Awake in System Settings › General › Login Items.";
+"login.allow" = "Allow AI-Awake Lockscreen in System Settings › General › Login Items.";
 "quit" = "Quit";
 "back" = "Back";
 "dismiss" = "Dismiss";
@@ -41,7 +41,7 @@
 "lock.key" = "{0} every {1}";
 "lock.hint" = "Covers all displays while tasks run. Force quitting removes the cover.";
 "lock.hold" = "While locked, auto-pause waits and scheduled sleep is skipped.";
-"lock.active" = "Keep Awake is locked";
+"lock.active" = "AI-Awake Lockscreen is locked";
 "lock.prompt" = "Enter App Lock password";
 "lock.unlock" = "Unlock";
 "lock.retry" = "Try again in {0}";
@@ -49,7 +49,7 @@
 "lock.failed" = "Couldn’t cover every display. App Lock is off.";
 "pass.newTitle" = "Set App Lock password";
 "pass.changeTitle" = "Change App Lock password";
-"pass.hint" = "Choose a separate password for Keep Awake. Don’t reuse your Mac login password.";
+"pass.hint" = "Choose a separate password for AI-Awake Lockscreen. Don’t reuse your Mac login password.";
 "pass.current" = "Current App Lock password";
 "pass.new" = "New password (6 characters or more)";
 "pass.repeat" = "Repeat new password";
@@ -76,7 +76,7 @@
 "sleep.remaining" = "{0} left";
 "sleep.minutes" = "minutes";
 "sleep.next" = "Next sleep · {0}";
-"sleep.paused" = "Keep Awake is paused. Your Mac may sleep earlier.";
+"sleep.paused" = "AI-Awake Lockscreen is paused. Your Mac may sleep earlier.";
 "sleep.early" = "Auto-pause comes first. Your Mac may sleep earlier.";
 "sleep.invalidMinutes" = "Enter a whole number from 1 to 10,080.";
 "sleep.future" = "Choose a future time.";

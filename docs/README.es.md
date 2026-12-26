@@ -1,20 +1,22 @@
-# Keep Awake
+# AI-Awake Lockscreen
 
 [English](../README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Español**
 
 ## Bloquea la pantalla mientras la IA sigue trabajando.
 
-Deja que la IA escriba código y ejecute pruebas mientras te tomas un descanso. Keep Awake mantiene activos el Mac y sus pantallas y las cubre con una pantalla protegida por contraseña. Así reduces el riesgo de que un niño toque el teclado o alguien use tu ordenador e interrumpa la tarea.
+Deja que la IA escriba código y ejecute pruebas mientras te tomas un descanso. AI-Awake Lockscreen mantiene activos el Mac y sus pantallas y las cubre con una pantalla protegida por contraseña. Así reduces el riesgo de que un niño toque el teclado o alguien use tu ordenador e interrumpa la tarea.
 
-**[↓ Descargar gratis para Mac](https://github.com/jason-jm/keep-awake/releases/latest/download/Keep-Awake-universal.dmg)** · [SHA-256](https://github.com/jason-jm/keep-awake/releases/latest/download/Keep-Awake-universal.dmg.sha256) · [Todas las versiones](https://github.com/jason-jm/keep-awake/releases)
+**[↓ Descargar gratis para Mac](https://github.com/jason-jm/AI-Awake-Lockscreen/releases/latest/download/AI-Awake-Lockscreen-universal.dmg)** · [SHA-256](https://github.com/jason-jm/AI-Awake-Lockscreen/releases/latest/download/AI-Awake-Lockscreen-universal.dmg.sha256) · [Todas las versiones](https://github.com/jason-jm/AI-Awake-Lockscreen/releases)
 
 Gratis y de código abierto · MIT · macOS 13+ · Apple silicon + Intel
 
-![El menú de Keep Awake y la pantalla de bloqueo](images/es.jpg)
+![El menú de AI-Awake Lockscreen y la pantalla de bloqueo](images/es.jpg)
 
 ## Primeros pasos
 
-1. Abre el DMG, arrastra **Keep Awake** a Aplicaciones y abre la app. Compatible con macOS 13 o posterior en Mac con chip de Apple o procesador Intel.
+**¿Vienes de Keep Awake?** Desbloquea y cierra la app anterior. Sácala de Aplicaciones antes de instalar AI-Awake Lockscreen. Se conservarán tus ajustes y tu contraseña de bloqueo.
+
+1. Abre el DMG, arrastra **AI-Awake Lockscreen** a Aplicaciones y abre la app. Compatible con macOS 13 o posterior en Mac con chip de Apple o procesador Intel.
 2. Haz clic en la taza de la barra de menús y activa el interruptor. La app usa el idioma de macOS. Pulsa el globo para cambiarlo.
 3. Inicia la tarea de IA y pulsa **Bloquear**. La primera vez, crea una contraseña exclusiva de al menos seis caracteres. Nunca uses la contraseña de inicio de sesión del Mac. Comprueba que todas las pantallas estén cubiertas antes de alejarte.
 4. Al volver, introduce la contraseña de la app. Se restablecerán los ajustes anteriores.

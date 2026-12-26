@@ -2,10 +2,10 @@
 import PackageDescription
 
 let package = Package(
-    name: "KeepAwake",
+    name: "AIAwakeLockscreen",
     platforms: [.macOS(.v13)],
     targets: [
-        .executableTarget(name: "KeepAwake", path: "Sources/KeepAwake"),
-        .testTarget(name: "KeepAwakeTests", dependencies: ["KeepAwake"])
+        .executableTarget(name: "AIAwakeLockscreen", path: "Sources/AIAwakeLockscreen"),
+        .testTarget(name: "AIAwakeLockscreenTests", dependencies: ["AIAwakeLockscreen"])
     ]
 )

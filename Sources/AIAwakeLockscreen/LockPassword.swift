@@ -56,6 +56,7 @@ protocol LockPasswordStoring: Sendable {
 
 struct LockKeychain: LockPasswordStoring {
     let service: String
+    // Keep the service name stable so pre-1.5 passwords remain usable.
     init(service: String = "com.local.KeepAwake.application-lock") { self.service = service }
 
     private var query: [String: Any] {
@@ -85,7 +86,7 @@ struct LockKeychain: LockPasswordStoring {
             status = SecItemUpdate(query as CFDictionary, [kSecValueData as String: data] as CFDictionary)
         } else {
             var item = query
-            item[kSecAttrLabel as String] = "Keep Awake · " + tr("lock.name")
+            item[kSecAttrLabel as String] = "AI-Awake Lockscreen · " + tr("lock.name")
             item[kSecValueData as String] = data
             status = SecItemAdd(item as CFDictionary, nil)
         }

@@ -14,7 +14,7 @@
 "auto.help" = "暂停后恢复系统的自动睡眠设置，定时休眠计划仍然有效。";
 "startup" = "打开应用时自动开始";
 "login" = "登录 Mac 时自动打开";
-"login.allow" = "请在「系统设置 › 通用 › 登录项」中允许 Keep Awake。";
+"login.allow" = "请在「系统设置 › 通用 › 登录项」中允许 AI-Awake Lockscreen。";
 "quit" = "退出";
 "back" = "返回";
 "dismiss" = "关闭提示";
@@ -41,7 +41,7 @@
 "lock.key" = "每 {1} 按一次 {0}";
 "lock.hint" = "覆盖所有屏幕，后台继续运行。强制退出应用会解除遮挡。";
 "lock.hold" = "锁定期间不自动暂停，跳过到点的休眠计划。";
-"lock.active" = "Keep Awake 应用锁已开启";
+"lock.active" = "AI-Awake Lockscreen 应用锁已开启";
 "lock.prompt" = "输入应用锁密码";
 "lock.unlock" = "解锁";
 "lock.retry" = "请在 {0} 后重试";
@@ -49,7 +49,7 @@
 "lock.failed" = "未能覆盖全部显示器，应用锁没有开启。";
 "pass.newTitle" = "设置应用锁密码";
 "pass.changeTitle" = "修改应用锁密码";
-"pass.hint" = "为 Keep Awake 设置独立密码。请勿使用 Mac 登录密码。";
+"pass.hint" = "为 AI-Awake Lockscreen 设置独立密码。请勿使用 Mac 登录密码。";
 "pass.current" = "当前应用锁密码";
 "pass.new" = "新密码，至少 6 个字符";
 "pass.repeat" = "再次输入新密码";

@@ -60,7 +60,7 @@ final class LockWindows: NSObject, LockPresenting {
             window.isReleasedWhenClosed = false
             window.isRestorable = false
             window.animationBehavior = .none
-            window.title = "Keep Awake · " + tr("lock.name")
+            window.title = "AI-Awake Lockscreen · " + tr("lock.name")
             let content = NSHostingView(rootView: LockScreenView(lock: lock))
             content.sizingOptions = []
             window.contentView = content

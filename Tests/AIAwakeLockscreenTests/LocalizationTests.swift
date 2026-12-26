@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import KeepAwake
+@testable import AIAwakeLockscreen
 
 struct LocalizationTests {
     @Test func languageFallbackAndOverride() {
@@ -39,7 +39,7 @@ struct LocalizationTests {
 
     @Test func everySourceKeyHasATranslation() throws {
         let directory = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
-            .deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("Sources/KeepAwake")
+            .deletingLastPathComponent().deletingLastPathComponent().appendingPathComponent("Sources/AIAwakeLockscreen")
         let pattern = try NSRegularExpression(pattern: #"\btr\("([A-Za-z.]+)""#)
         var used = Set<String>()
         for url in try FileManager.default.contentsOfDirectory(at: directory, includingPropertiesForKeys: nil)
@@ -59,7 +59,7 @@ struct LocalizationTests {
     }
 
     @Test @MainActor func firstLaunchDoesNotRequestOrCheckInputPermission() {
-        let name = "KeepAwake.fresh.\(UUID().uuidString)"
+        let name = "AIAwakeLockscreen.fresh.\(UUID().uuidString)"
         let defaults = UserDefaults(suiteName: name)!
         defer { defaults.removePersistentDomain(forName: name) }
         defaults.set(false, forKey: "startOnLaunch")
@@ -76,7 +76,7 @@ struct LocalizationTests {
     }
 
     @Test @MainActor func intervalAndLegacyPreferences() {
-        let name = "KeepAwake.test.\(UUID().uuidString)"
+        let name = "AIAwakeLockscreen.test.\(UUID().uuidString)"
         let defaults = UserDefaults(suiteName: name)!
         defer { defaults.removePersistentDomain(forName: name) }
         defaults.set(false, forKey: "startOnLaunch")

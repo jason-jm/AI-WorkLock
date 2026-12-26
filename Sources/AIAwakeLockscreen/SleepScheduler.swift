@@ -148,7 +148,7 @@ final class SleepScheduler: NSObject, ObservableObject {
 
         // Stay responsive to the deadline even with the menu closed and input simulation paused.
         activity = ProcessInfo.processInfo.beginActivity(
-            options: .userInitiatedAllowingIdleSystemSleep, reason: "Keep Awake · " + tr("sleep.name")
+            options: .userInitiatedAllowingIdleSystemSleep, reason: "AI-Awake Lockscreen · " + tr("sleep.name")
         )
         let timer = Timer(fire: next.date, interval: 0, repeats: false) { [weak self] _ in
             MainActor.assumeIsolated { self?.checkDeadline(at: Date()) }

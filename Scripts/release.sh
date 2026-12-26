@@ -5,9 +5,11 @@ cd "$(dirname "$0")/.."
 
 identity="${1:?Use ./build.sh release}"
 profile="${APPLE_KEYCHAIN_PROFILE:?Set APPLE_KEYCHAIN_PROFILE}"
-app="build/Keep Awake.app"
+appName="$(plutil -extract CFBundleName raw Resources/Info.plist)"
+app="build/$appName.app"
+executable="$(plutil -extract CFBundleExecutable raw "$app/Contents/Info.plist")"
 version="$(plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")"
-name="Keep-Awake-$version-universal.dmg"
+name="AI-Awake-Lockscreen-$version-universal.dmg"
 work="$(mktemp -d "$PWD/build/release-$version.XXXXXX")"
 dmg="$work/$name"
 echo "Release staging and notary logs in $work"
@@ -32,7 +34,7 @@ notarize() {
 
 verify_app() {
     local bundle="$1"
-    for arch in arm64 x86_64; do lipo "$bundle/Contents/MacOS/KeepAwake" -verify_arch "$arch"; done
+    for arch in arm64 x86_64; do lipo "$bundle/Contents/MacOS/$executable" -verify_arch "$arch"; done
     codesign --verify --strict --all-architectures --verbose=2 "$bundle"
     xcrun stapler validate "$bundle"
     spctl --assess --type execute -vv "$bundle"
@@ -41,13 +43,13 @@ verify_app() {
 
 codesign -dvv "$app" 2>&1 | grep '^Authority=Developer ID Application:'
 if ! xcrun stapler validate -q "$app" 2>/dev/null; then
-    ditto -c -k --keepParent "$app" "$work/Keep-Awake.zip"
-    notarize "$work/Keep-Awake.zip" "$app" app
+    ditto -c -k --keepParent "$app" "$work/AI-Awake-Lockscreen.zip"
+    notarize "$work/AI-Awake-Lockscreen.zip" "$app" app
 fi
 verify_app "$app"
 
 swift Scripts/make_installer.swift
-uvx --from dmgbuild==1.6.7 dmgbuild -s Scripts/dmg.py 'Keep Awake' "$dmg"
+uvx --from dmgbuild==1.6.7 dmgbuild -s Scripts/dmg.py "$appName" "$dmg"
 codesign --force --sign "$identity" --timestamp --identifier com.local.KeepAwake.dmg "$dmg"
 notarize "$dmg" "$dmg" dmg
 codesign --verify --strict --verbose=2 "$dmg"
@@ -59,12 +61,12 @@ mkdir "$work/mounted" "$work/installed"
 hdiutil attach -readonly -nobrowse -mountpoint "$work/mounted" "$dmg" >/dev/null
 trap 'hdiutil detach "$work/mounted" >/dev/null' EXIT
 [[ "$(readlink "$work/mounted/Applications")" == /Applications ]]
-verify_app "$work/mounted/Keep Awake.app"
-ditto "$work/mounted/Keep Awake.app" "$work/installed/Keep Awake.app"
+verify_app "$work/mounted/$appName.app"
+ditto "$work/mounted/$appName.app" "$work/installed/$appName.app"
 hdiutil detach "$work/mounted" >/dev/null
 trap - EXIT
-verify_app "$work/installed/Keep Awake.app"
-cmp "$app/Contents/MacOS/KeepAwake" "$work/installed/Keep Awake.app/Contents/MacOS/KeepAwake"
+verify_app "$work/installed/$appName.app"
+cmp "$app/Contents/MacOS/$executable" "$work/installed/$appName.app/Contents/MacOS/$executable"
 
 mkdir -p release
 mv "$dmg" "release/$name"

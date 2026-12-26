@@ -14,7 +14,7 @@
 "auto.help" = "暫停後恢復系統的自動睡眠設定，定時睡眠排程仍然有效。";
 "startup" = "開啟應用程式時自動開始";
 "login" = "登入 Mac 時自動開啟";
-"login.allow" = "請在「系統設定 › 一般 › 登入項目」中允許 Keep Awake。";
+"login.allow" = "請在「系統設定 › 一般 › 登入項目」中允許 AI-Awake Lockscreen。";
 "quit" = "結束";
 "back" = "返回";
 "dismiss" = "關閉提示";
@@ -41,7 +41,7 @@
 "lock.key" = "每 {1} 按一次 {0}";
 "lock.hint" = "遮住所有螢幕，背景作業繼續執行。強制結束應用程式會移除遮罩。";
 "lock.hold" = "鎖定期間暫緩自動暫停，並略過到期的睡眠排程。";
-"lock.active" = "Keep Awake 已鎖定";
+"lock.active" = "AI-Awake Lockscreen 已鎖定";
 "lock.prompt" = "輸入應用程式鎖密碼";
 "lock.unlock" = "解鎖";
 "lock.retry" = "請在 {0} 後再試";
@@ -49,7 +49,7 @@
 "lock.failed" = "無法遮住所有螢幕，應用程式鎖未啟用。";
 "pass.newTitle" = "設定應用程式鎖密碼";
 "pass.changeTitle" = "更改應用程式鎖密碼";
-"pass.hint" = "請為 Keep Awake 設定獨立密碼。請勿使用 Mac 登入密碼。";
+"pass.hint" = "請為 AI-Awake Lockscreen 設定獨立密碼。請勿使用 Mac 登入密碼。";
 "pass.current" = "目前的應用程式鎖密碼";
 "pass.new" = "新密碼，至少 6 個字元";
 "pass.repeat" = "再次輸入新密碼";

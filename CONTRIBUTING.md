@@ -1,20 +1,24 @@
-# Contributing to Keep Awake
+# Contributing to AI-Awake Lockscreen
 
-Keep Awake is a SwiftUI and AppKit menu bar app. Its deployment target is macOS 13. Use a current Mac with Swift 6 and Xcode 16 or later, or equivalent Apple Command Line Tools with Swift Testing. There are no third-party runtime dependencies.
+AI-Awake Lockscreen is a SwiftUI and AppKit menu bar app. Its deployment target is macOS 13. Use a current Mac with Swift 6 and Xcode 16 or later, or equivalent Apple Command Line Tools with Swift Testing. There are no third-party runtime dependencies.
 
 ## Build and test
 
 ```sh
-git clone https://github.com/jason-jm/keep-awake.git
-cd keep-awake
+git clone https://github.com/jason-jm/AI-Awake-Lockscreen.git
+cd AI-Awake-Lockscreen
 ./Scripts/test.sh
 ./build.sh
-open "build/Keep Awake.app"
+open "build/AI-Awake Lockscreen.app"
 ```
 
 The development build uses an ad hoc signature. Keep only one copy running. A local build shares the preference domain of the distributed app but has a different signing identity. Use a separate test account for development if you use the release build daily. Changes in signing identity can require new input permissions or Keychain approval. The optional `./build.sh install` command refuses to overwrite an existing installation.
 
 Tests cover language matching, translations, date formatting, input opt-in and timing, power management, password changes, rate limiting, lock recovery, sleep scheduling and daylight saving time. The tests use mock input, cover windows and sleep callbacks. They never put the test Mac to sleep or send real keystrokes.
+
+## Upgrade compatibility
+
+The app was originally called Keep Awake. Preserve the bundle ID `com.local.KeepAwake`, signing identity and Keychain service `com.local.KeepAwake.application-lock` across releases. These identifiers preserve preferences and the password verifier.
 
 ## Translations and screenshots
 
@@ -36,7 +40,7 @@ Use a Developer ID Application identity and an existing notarytool Keychain prof
 
 1. Bump both version fields in `Resources/Info.plist`. Build from a clean checkout of the intended commit.
 2. Run `APPLE_KEYCHAIN_PROFILE=your-local-profile ./build.sh release`. This runs tests, creates both architectures, signs with the hardened runtime, notarizes and staples the app and disk image, and checks a mounted and copied app.
-3. Review the notary logs under `build/release-*`. Verify the signed app on an independent Mac where possible. Verify the checksum with `cd release && shasum -a 256 -c Keep-Awake-1.4.0-universal.dmg.sha256`, substituting the release number.
-4. Tag the tested commit. For the stable GitHub download URL, publish the verified image as `Keep-Awake-universal.dmg` with a matching `Keep-Awake-universal.dmg.sha256` file. Upload no other build products. Verify the public download against the original SHA-256 after publishing.
+3. Review the notary logs under `build/release-*`. Verify the signed app on an independent Mac where possible. Verify the checksum with `cd release && shasum -a 256 -c AI-Awake-Lockscreen-1.5.0-universal.dmg.sha256`, substituting the release number.
+4. Tag the tested commit. For the stable GitHub download URL, publish the verified image as `AI-Awake-Lockscreen-universal.dmg` with a matching `AI-Awake-Lockscreen-universal.dmg.sha256` file. For backward compatibility, also attach an identical copy and checksum under the original names `Keep-Awake-universal.dmg` and `Keep-Awake-universal.dmg.sha256`. Verify the public download against the original SHA-256 after publishing.
 
 See [Apple’s notarization guide](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution) for account and signing requirements.

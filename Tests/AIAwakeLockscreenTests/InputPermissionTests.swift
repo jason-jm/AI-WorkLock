@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import KeepAwake
+@testable import AIAwakeLockscreen
 
 @MainActor
 struct InputPermissionTests {
@@ -9,7 +9,7 @@ struct InputPermissionTests {
     }
 
     private func withController(_ body: (AwakeController, Access) -> Void) {
-        let name = "KeepAwake.permissions.\(UUID().uuidString)"
+        let name = "AIAwakeLockscreen.permissions.\(UUID().uuidString)"
         let defaults = UserDefaults(suiteName: name)!
         defaults.set(false, forKey: "startOnLaunch")
         defaults.set(180, forKey: "intervalValue")
