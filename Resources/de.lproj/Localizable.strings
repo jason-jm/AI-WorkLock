@@ -14,7 +14,7 @@
 "auto.help" = "Die Pause stellt die normale Energieverwaltung wieder her. Der Zeitplan bleibt aktiv.";
 "startup" = "Beim Öffnen sofort wach halten";
 "login" = "Bei Anmeldung öffnen";
-"login.allow" = "AI-Awake Lockscreen unter Systemeinstellungen › Allgemein › Anmeldeobjekte erlauben.";
+"login.allow" = "AI WorkLock unter Systemeinstellungen › Allgemein › Anmeldeobjekte erlauben.";
 "quit" = "Beenden";
 "back" = "Zurück";
 "dismiss" = "Schließen";
@@ -41,7 +41,7 @@
 "lock.key" = "{0} alle {1}";
 "lock.hint" = "Verdeckt alle Bildschirme. Aufgaben laufen weiter. Erzwungenes Beenden hebt die Sperre auf.";
 "lock.hold" = "Während der Sperre wartet die Auto-Pause. Anstehende Ruhezeiten werden übersprungen.";
-"lock.active" = "AI-Awake Lockscreen ist gesperrt";
+"lock.active" = "AI WorkLock ist gesperrt";
 "lock.prompt" = "App-Passwort eingeben";
 "lock.unlock" = "Entsperren";
 "lock.retry" = "In {0} erneut versuchen";
@@ -49,7 +49,7 @@
 "lock.failed" = "Nicht alle Bildschirme konnten verdeckt werden. App-Sperre ist aus.";
 "pass.newTitle" = "App-Passwort festlegen";
 "pass.changeTitle" = "App-Passwort ändern";
-"pass.hint" = "Wähle ein eigenes Passwort für AI-Awake Lockscreen. Verwende dafür nicht dein Mac-Anmeldepasswort.";
+"pass.hint" = "Wähle ein eigenes Passwort für AI WorkLock. Verwende dafür nicht dein Mac-Anmeldepasswort.";
 "pass.current" = "Bisheriges App-Passwort";
 "pass.new" = "Neues Passwort (mindestens 6 Zeichen)";
 "pass.repeat" = "Neues Passwort wiederholen";
@@ -76,7 +76,7 @@
 "sleep.remaining" = "Noch {0}";
 "sleep.minutes" = "Minuten";
 "sleep.next" = "Nächste Ruhezeit · {0}";
-"sleep.paused" = "AI-Awake Lockscreen pausiert. Dein Mac kann früher in den Ruhezustand wechseln.";
+"sleep.paused" = "AI WorkLock pausiert. Dein Mac kann früher in den Ruhezustand wechseln.";
 "sleep.early" = "Die Auto-Pause beginnt vorher. Dein Mac kann früher in den Ruhezustand wechseln.";
 "sleep.invalidMinutes" = "Eine ganze Zahl von 1 bis 10.080 eingeben.";
 "sleep.future" = "Wähle einen zukünftigen Zeitpunkt.";

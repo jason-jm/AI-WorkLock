@@ -86,7 +86,7 @@ struct LockKeychain: LockPasswordStoring {
             status = SecItemUpdate(query as CFDictionary, [kSecValueData as String: data] as CFDictionary)
         } else {
             var item = query
-            item[kSecAttrLabel as String] = "AI-Awake Lockscreen · " + tr("lock.name")
+            item[kSecAttrLabel as String] = "AI WorkLock · " + tr("lock.name")
             item[kSecValueData as String] = data
             status = SecItemAdd(item as CFDictionary, nil)
         }

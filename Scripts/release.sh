@@ -9,7 +9,7 @@ appName="$(plutil -extract CFBundleName raw Resources/Info.plist)"
 app="build/$appName.app"
 executable="$(plutil -extract CFBundleExecutable raw "$app/Contents/Info.plist")"
 version="$(plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")"
-name="AI-Awake-Lockscreen-$version-universal.dmg"
+name="AI-WorkLock-$version-universal.dmg"
 work="$(mktemp -d "$PWD/build/release-$version.XXXXXX")"
 dmg="$work/$name"
 echo "Release staging and notary logs in $work"
@@ -43,8 +43,8 @@ verify_app() {
 
 codesign -dvv "$app" 2>&1 | grep '^Authority=Developer ID Application:'
 if ! xcrun stapler validate -q "$app" 2>/dev/null; then
-    ditto -c -k --keepParent "$app" "$work/AI-Awake-Lockscreen.zip"
-    notarize "$work/AI-Awake-Lockscreen.zip" "$app" app
+    ditto -c -k --keepParent "$app" "$work/AI-WorkLock.zip"
+    notarize "$work/AI-WorkLock.zip" "$app" app
 fi
 verify_app "$app"
 

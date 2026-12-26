@@ -27,7 +27,7 @@ for scale in [1, 2] {
     NSGraphicsContext.current = NSGraphicsContext(bitmapImageRep: rep)
     NSGradient(colors: [color(0xFFF3E4), color(0xFFFBF8), color(0xEFEEFF)])!
         .draw(in: canvas, angle: -16)
-    drawText("AI-Awake Lockscreen", centerY: 51, size: 28, weight: .bold, tint: 0x302839)
+    drawText("AI WorkLock", centerY: 51, size: 28, weight: .bold, tint: 0x302839)
     drawText("macOS 13+    ·    Apple silicon & Intel", centerY: 87, size: 14, weight: .regular, tint: 0x665C69)
 
     let arrow = NSBezierPath()

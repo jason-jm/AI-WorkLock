@@ -14,7 +14,7 @@
 "auto.help" = "La pause rétablit la veille normale. La mise en veille programmée reste active.";
 "startup" = "Empêcher la veille dès l’ouverture";
 "login" = "Ouvrir à l’ouverture de session";
-"login.allow" = "Autorisez AI-Awake Lockscreen dans Réglages Système › Général › Ouverture.";
+"login.allow" = "Autorisez AI WorkLock dans Réglages Système › Général › Ouverture.";
 "quit" = "Quitter";
 "back" = "Retour";
 "dismiss" = "Fermer";
@@ -41,7 +41,7 @@
 "lock.key" = "{0} toutes les {1}";
 "lock.hint" = "Masque tous les écrans pendant que les tâches continuent. Forcer la fermeture retire le masque.";
 "lock.hold" = "Le verrouillage suspend la pause automatique et ignore les mises en veille prévues.";
-"lock.active" = "AI-Awake Lockscreen est verrouillé";
+"lock.active" = "AI WorkLock est verrouillé";
 "lock.prompt" = "Mot de passe de l’appli";
 "lock.unlock" = "Déverrouiller";
 "lock.retry" = "Réessayez dans {0}";
@@ -49,7 +49,7 @@
 "lock.failed" = "Impossible de couvrir tous les écrans. Verrouillage désactivé.";
 "pass.newTitle" = "Définir le mot de passe";
 "pass.changeTitle" = "Modifier le mot de passe";
-"pass.hint" = "Choisissez un mot de passe propre à AI-Awake Lockscreen. Évitez celui de votre Mac.";
+"pass.hint" = "Choisissez un mot de passe propre à AI WorkLock. Évitez celui de votre Mac.";
 "pass.current" = "Mot de passe actuel";
 "pass.new" = "Nouveau mot de passe (6 caractères minimum)";
 "pass.repeat" = "Confirmez le mot de passe";
@@ -76,7 +76,7 @@
 "sleep.remaining" = "Temps restant · {0}";
 "sleep.minutes" = "minutes";
 "sleep.next" = "Prochaine veille · {0}";
-"sleep.paused" = "AI-Awake Lockscreen est en pause. Votre Mac peut se mettre en veille plus tôt.";
+"sleep.paused" = "AI WorkLock est en pause. Votre Mac peut se mettre en veille plus tôt.";
 "sleep.early" = "La pause automatique interviendra avant. Votre Mac peut se mettre en veille plus tôt.";
 "sleep.invalidMinutes" = "Saisissez un nombre entier entre 1 et 10 080.";
 "sleep.future" = "Choisissez une heure à venir.";

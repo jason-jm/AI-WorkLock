@@ -1,22 +1,22 @@
-# AI-Awake Lockscreen
+# AI WorkLock
 
 [English](../README.md) · **简体中文** · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
 ## 锁住屏幕，让 AI 继续工作。
 
-让 AI 写代码、跑测试，自己去吃顿饭。AI-Awake Lockscreen 让 Mac 保持唤醒、屏幕常亮，还能用独立密码遮住所有显示器。孩子好奇按几下键盘，或者有人走到你的电脑前，都不容易打断正在运行的任务。
+让 AI 写代码、跑测试，自己去吃顿饭。AI WorkLock 让 Mac 保持唤醒、屏幕常亮，还能用独立密码遮住所有显示器。孩子好奇按几下键盘，或者有人走到你的电脑前，都不容易打断正在运行的任务。
 
-**[↓ 免费下载 Mac 版](https://github.com/jason-jm/AI-Awake-Lockscreen/releases/latest/download/AI-Awake-Lockscreen-universal.dmg)** · [SHA-256](https://github.com/jason-jm/AI-Awake-Lockscreen/releases/latest/download/AI-Awake-Lockscreen-universal.dmg.sha256) · [所有版本](https://github.com/jason-jm/AI-Awake-Lockscreen/releases)
+**[↓ 免费下载 Mac 版](https://github.com/jason-jm/AI-WorkLock/releases/latest/download/AI-WorkLock-universal.dmg)** · [SHA-256](https://github.com/jason-jm/AI-WorkLock/releases/latest/download/AI-WorkLock-universal.dmg.sha256) · [所有版本](https://github.com/jason-jm/AI-WorkLock/releases)
 
 免费开源 · MIT · macOS 13+ · Apple silicon + Intel
 
-![AI-Awake Lockscreen 菜单和全屏应用锁](images/zh-Hans.jpg)
+![AI WorkLock 菜单和全屏应用锁](images/zh-Hans.jpg)
 
 ## 怎么用
 
-**从 Keep Awake 升级？** 请先解锁并退出旧版，将旧应用移出「应用程序」，再安装 AI-Awake Lockscreen。原设置和应用锁密码会沿用。
+**从 AI-Awake Lockscreen 或 Keep Awake 升级？** 请先解锁并退出旧版，将旧应用移出「应用程序」，再安装 AI WorkLock。原设置和应用锁密码会沿用。
 
-1. 打开 DMG，把 **AI-Awake Lockscreen** 拖到「应用程序」并打开。支持 macOS 13 及以上版本，兼容 Apple 芯片和 Intel Mac。
+1. 打开 DMG，把 **AI WorkLock** 拖到「应用程序」并打开。支持 macOS 13 及以上版本，兼容 Apple 芯片和 Intel Mac。
 2. 点击菜单栏的咖啡杯。打开主开关，Mac 和屏幕就不会因空闲而睡眠。点击地球图标可切换语言，默认跟随系统。
 3. 启动 AI 任务，点击 **立即锁定**。首次使用时设置至少 6 个字符的独立应用锁密码，请勿使用 Mac 登录密码。离开前确认每块屏幕都已被遮住。
 4. 回来后输入应用锁密码，即可继续使用电脑。保持唤醒会恢复到锁定前的状态。

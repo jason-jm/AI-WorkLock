@@ -13,7 +13,7 @@ struct Snapshots {
         precondition(lang.strings.count >= 90)
         let output = URL(fileURLWithPath: CommandLine.arguments[1]).appendingPathComponent(lang.rawValue)
         try FileManager.default.createDirectory(at: output, withIntermediateDirectories: true)
-        let domain = "AIAwakeLockscreen.snapshots.\(UUID().uuidString)"
+        let domain = "AIWorkLock.snapshots.\(UUID().uuidString)"
         let defaults = UserDefaults(suiteName: domain)!
         defer { defaults.removePersistentDomain(forName: domain) }
         defaults.set(false, forKey: "startOnLaunch")

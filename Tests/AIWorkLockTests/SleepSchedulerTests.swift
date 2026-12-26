@@ -1,6 +1,6 @@
 import AppKit
 import Testing
-@testable import AIAwakeLockscreen
+@testable import AIWorkLock
 
 struct SleepRuleTests {
     private var calendar: Calendar {
@@ -49,7 +49,7 @@ struct SleepSchedulerTests {
     }
 
     private func withDefaults(_ body: (UserDefaults) throws -> Void) rethrows {
-        let name = "AIAwakeLockscreen.test.\(UUID().uuidString)"
+        let name = "AIWorkLock.test.\(UUID().uuidString)"
         let defaults = UserDefaults(suiteName: name)!
         defer { defaults.removePersistentDomain(forName: name) }
         try body(defaults)

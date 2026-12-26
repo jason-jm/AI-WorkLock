@@ -1,22 +1,22 @@
-# AI-Awake Lockscreen
+# AI WorkLock
 
 [English](../README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · **日本語** · [한국어](README.ko.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
 ## 画面をロックしても、AI は作業を続けます。
 
-AI にコードの作成やテストを任せて、ちょっと席を外したいときに。AI-Awake Lockscreen は Mac とディスプレイのスリープを防ぎ、すべての画面を専用パスワードで覆います。お子さんがキーボードに触れたり、ほかの人がパソコンを操作したりしても、作業を中断されにくくなります。
+AI にコードの作成やテストを任せて、ちょっと席を外したいときに。AI WorkLock は Mac とディスプレイのスリープを防ぎ、すべての画面を専用パスワードで覆います。お子さんがキーボードに触れたり、ほかの人がパソコンを操作したりしても、作業を中断されにくくなります。
 
-**[↓ Mac 版を無料でダウンロード](https://github.com/jason-jm/AI-Awake-Lockscreen/releases/latest/download/AI-Awake-Lockscreen-universal.dmg)** · [SHA-256](https://github.com/jason-jm/AI-Awake-Lockscreen/releases/latest/download/AI-Awake-Lockscreen-universal.dmg.sha256) · [すべてのリリース](https://github.com/jason-jm/AI-Awake-Lockscreen/releases)
+**[↓ Mac 版を無料でダウンロード](https://github.com/jason-jm/AI-WorkLock/releases/latest/download/AI-WorkLock-universal.dmg)** · [SHA-256](https://github.com/jason-jm/AI-WorkLock/releases/latest/download/AI-WorkLock-universal.dmg.sha256) · [すべてのリリース](https://github.com/jason-jm/AI-WorkLock/releases)
 
 無料・オープンソース · MIT · macOS 13+ · Apple silicon + Intel
 
-![AI-Awake Lockscreen のメニューとロック画面](images/ja.jpg)
+![AI WorkLock のメニューとロック画面](images/ja.jpg)
 
 ## 使い方
 
-**Keep Awake からのアップグレード**　旧版のロックを解除して終了し、「アプリケーション」から移動してから AI-Awake Lockscreen をインストールしてください。設定とアプリロックのパスワードは引き継がれます。
+**AI-Awake Lockscreen または Keep Awake からのアップグレード**　旧版のロックを解除して終了し、「アプリケーション」から移動してから AI WorkLock をインストールしてください。設定とアプリロックのパスワードは引き継がれます。
 
-1. DMG を開き、**AI-Awake Lockscreen** を「アプリケーション」にドラッグして起動します。macOS 13 以降の Apple シリコン搭載 Mac と Intel Mac に対応しています。
+1. DMG を開き、**AI WorkLock** を「アプリケーション」にドラッグして起動します。macOS 13 以降の Apple シリコン搭載 Mac と Intel Mac に対応しています。
 2. メニューバーのコーヒーカップをクリックし、スイッチをオンにします。言語は macOS の設定に従います。地球儀のアイコンから変更できます。
 3. AI の処理を開始し、**ロック** をクリックします。初回は 6 文字以上の専用パスワードを設定してください。Mac のログインパスワードは使わないでください。すべての画面が覆われたことを確認してから離席します。
 4. 戻ったら専用パスワードを入力します。ロック前のスリープ防止設定に戻ります。

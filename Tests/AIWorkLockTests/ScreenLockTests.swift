@@ -1,6 +1,6 @@
 import AppKit
 import Testing
-@testable import AIAwakeLockscreen
+@testable import AIWorkLock
 
 private final class TestPasswordStore: LockPasswordStoring, @unchecked Sendable {
     private let mutex = NSLock()
@@ -34,7 +34,7 @@ struct ScreenLockTests {
     }
 
     private func withLock(_ run: (AwakeController, SleepScheduler, ScreenLockController, Surface) async throws -> Void) async rethrows {
-        let name = "AIAwakeLockscreen.cover.\(UUID().uuidString)"
+        let name = "AIWorkLock.cover.\(UUID().uuidString)"
         let defaults = UserDefaults(suiteName: name)!
         defaults.set(false, forKey: "startOnLaunch")
         defaults.set(180, forKey: "intervalValue")

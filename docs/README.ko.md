@@ -1,22 +1,22 @@
-# AI-Awake Lockscreen
+# AI WorkLock
 
 [English](../README.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md) · [日本語](README.ja.md) · **한국어** · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md)
 
 ## 화면을 잠가도 AI는 계속 일합니다.
 
-AI에 코드 작성과 테스트를 맡겨 두고 잠시 자리를 비워 보세요. AI-Awake Lockscreen는 Mac과 디스플레이의 잠자기를 막고 별도 암호로 모든 화면을 가립니다. 아이가 키보드를 누르거나 다른 사람이 컴퓨터를 만져도 작업이 중단될 위험을 줄여 줍니다.
+AI에 코드 작성과 테스트를 맡겨 두고 잠시 자리를 비워 보세요. AI WorkLock는 Mac과 디스플레이의 잠자기를 막고 별도 암호로 모든 화면을 가립니다. 아이가 키보드를 누르거나 다른 사람이 컴퓨터를 만져도 작업이 중단될 위험을 줄여 줍니다.
 
-**[↓ Mac용 무료 다운로드](https://github.com/jason-jm/AI-Awake-Lockscreen/releases/latest/download/AI-Awake-Lockscreen-universal.dmg)** · [SHA-256](https://github.com/jason-jm/AI-Awake-Lockscreen/releases/latest/download/AI-Awake-Lockscreen-universal.dmg.sha256) · [모든 릴리스](https://github.com/jason-jm/AI-Awake-Lockscreen/releases)
+**[↓ Mac용 무료 다운로드](https://github.com/jason-jm/AI-WorkLock/releases/latest/download/AI-WorkLock-universal.dmg)** · [SHA-256](https://github.com/jason-jm/AI-WorkLock/releases/latest/download/AI-WorkLock-universal.dmg.sha256) · [모든 릴리스](https://github.com/jason-jm/AI-WorkLock/releases)
 
 무료 오픈 소스 · MIT · macOS 13+ · Apple silicon + Intel
 
-![AI-Awake Lockscreen 메뉴와 앱 잠금 화면](images/ko.jpg)
+![AI WorkLock 메뉴와 앱 잠금 화면](images/ko.jpg)
 
 ## 시작하기
 
-**Keep Awake에서 업그레이드하시나요?** 기존 앱의 잠금을 해제하고 종료한 다음 응용 프로그램 폴더에서 옮기세요. AI-Awake Lockscreen을 설치하면 기존 설정과 앱 잠금 암호가 유지됩니다.
+**AI-Awake Lockscreen 또는 Keep Awake에서 업그레이드하시나요?** 기존 앱의 잠금을 해제하고 종료한 다음 응용 프로그램 폴더에서 옮기세요. AI WorkLock을 설치하면 기존 설정과 앱 잠금 암호가 유지됩니다.
 
-1. DMG 파일을 열고 **AI-Awake Lockscreen**를 응용 프로그램 폴더로 드래그한 다음 실행하세요. macOS 13 이상이 설치된 Apple Silicon 및 Intel Mac을 지원합니다.
+1. DMG 파일을 열고 **AI WorkLock**를 응용 프로그램 폴더로 드래그한 다음 실행하세요. macOS 13 이상이 설치된 Apple Silicon 및 Intel Mac을 지원합니다.
 2. 메뉴 막대의 커피잔을 클릭하고 스위치를 켜세요. 언어는 기본적으로 macOS 설정을 따르며 지구본 아이콘으로 바꿀 수 있습니다.
 3. AI 작업을 시작하고 **지금 잠금**을 누르세요. 처음에는 6자 이상의 앱 전용 암호를 설정하세요. Mac 로그인 암호는 사용하지 마세요. 모든 화면이 가려진 후 자리를 비우세요.
 4. 돌아오면 앱 잠금 암호를 입력하세요. 잠그기 전의 잠자기 방지 설정으로 돌아갑니다.

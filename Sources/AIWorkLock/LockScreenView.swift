@@ -31,7 +31,7 @@ struct LockScreenView: View {
                     .padding(.bottom, compact ? 16 : 38)
                     HStack(spacing: 10) {
                         SecureField(tr("lock.prompt"), text: $password)
-                            .accessibilityLabel("AI-Awake Lockscreen · " + tr("lock.prompt"))
+                            .accessibilityLabel("AI WorkLock · " + tr("lock.prompt"))
                             .textFieldStyle(.plain)
                             .font(.system(size: 16))
                             .focused($focused)

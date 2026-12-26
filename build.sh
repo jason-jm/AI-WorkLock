@@ -35,7 +35,7 @@ BIN_DIR="$(swift build "${args[@]}" --show-bin-path)"
 
 rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
-cp "$BIN_DIR/AIAwakeLockscreen" "$APP/Contents/MacOS/$EXECUTABLE"
+cp "$BIN_DIR/AIWorkLock" "$APP/Contents/MacOS/$EXECUTABLE"
 cp Resources/Info.plist "$APP/Contents/Info.plist"
 for locale in Resources/*.lproj; do
     plutil -lint -s "$locale/Localizable.strings"
@@ -64,14 +64,16 @@ echo "Built $APP"
 
 if [[ "$MODE" == install ]]; then
     destination="/Applications/$APP_NAME.app"
-    if pgrep -x KeepAwake >/dev/null || pgrep -f "/Contents/MacOS/$EXECUTABLE( |$)" >/dev/null; then
-        echo "Unlock and quit AI-Awake Lockscreen before installing a development build." >&2
+    if pgrep -x KeepAwake >/dev/null || pgrep -f "/Contents/MacOS/(AI-Awake Lockscreen|$EXECUTABLE)( |$)" >/dev/null; then
+        echo "Unlock and quit AI WorkLock before installing a development build." >&2
         exit 1
     fi
-    if [[ -e "/Applications/Keep Awake.app" ]]; then
-        echo "Keep Awake is installed. Quit it and move the old copy out of Applications before upgrading." >&2
-        exit 1
-    fi
+    for legacy in "AI-Awake Lockscreen" "Keep Awake"; do
+        if [[ -e "/Applications/$legacy.app" ]]; then
+            echo "$legacy is installed. Quit it and move the old copy out of Applications before upgrading." >&2
+            exit 1
+        fi
+    done
     if [[ -e "$destination" || -L "$destination" ]]; then
         echo "An app already exists at $destination. Use Finder to replace it if intended." >&2
         exit 1
